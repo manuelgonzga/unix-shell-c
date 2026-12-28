@@ -1,8 +1,5 @@
 # Mini Unix Shell in C
 
-![C](https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white)
-
-
 A simplified Shell project for Operating Systems.
 
 This program simulates a basic command-line interpreter similar to Bash, with support for:
@@ -11,8 +8,6 @@ This program simulates a basic command-line interpreter similar to Bash, with su
 - System signals
 - Job control (`jobs`, `fg`, `bg`)
 - Built-in commands (`cd`, `logout`)
-
----
 
 ## Project Structure
 
